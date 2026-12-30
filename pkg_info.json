@@ -1,0 +1,8 @@
+{
+  "filename": "pd.charm.hg18.example_0.99.4.tar.gz",
+  "maintainer": "Martin Aryee <aryee@jhu.edu>",
+  "package": "pd.charm.hg18.example",
+  "source_ver": "src/contrib/pd.charm.hg18.example_0.99.4.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/pd.charm.hg18.example_0.99.4.tar.gz",
+  "version": "0.99.4"
+}
